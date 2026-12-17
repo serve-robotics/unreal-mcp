@@ -8,4 +8,10 @@
 
 * SCS:1.0/SC:S/NE:C/PII:Y/SI:Y
 
+# unreal-mcp: Unreal Engine plugin (editor/simulation tooling and content); not deployed as a
+# service, no network exposure, no PII or sensitive data.
+*                                                                                SCS:1.0/SC:N/NE:L/PII:N/SI:N
+/Source/                                                                         SCS:1.0/SC:N/NE:L/PII:N/SI:N
+
+# Security workflows (keep last so they override the entries above)
 .github/workflows/security*     SCS:1.0/SC:M/NE:H/PII:Y/SI:Y
